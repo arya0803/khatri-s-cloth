@@ -1,0 +1,242 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+    
+    <script src="https://kit.fontawesome.com/d0beba43ed.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+        .small-img-group{
+            display: flex;
+            justify-content: space-between;
+        }
+        .small-img-col{
+            flex-basis: 24%;
+            cursor: pointer;
+            padding: 0px 3px;
+        }
+
+        .sproduct select{
+            display: block;
+            padding: 5px 10px;
+        }
+
+        .sproduct input{
+            width: 50px;
+            height: 48px;
+            padding-left: 10px;
+            font-size: 16px;
+            margin-right: 10px;
+        }
+        .sproduct input:focus{
+            outline: none;
+        }
+        .buy-btn{
+            opacity: 1;
+            transition: 0.3s all;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-2 fixed-top">
+        <div class="container">
+        <img src="logo/logo3.png" alt="logo" height="45rem" width="49rem" />
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span><i id="bar" class="fa-solid fa-bars"></i></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ml-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="cloth.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="shop.html">Shop</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Contact us</a>
+              </li>  
+              <li class="nav-item">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </li>
+          </div>
+        </div>
+      </nav>
+
+    <section class="container sproduct my-5 pt-5">
+        <div class="">
+            <div class="row">
+                <div class="col-lg-5 col-md-12 col-12">
+                    <img id="Mainimg" class="img-fluid w-100 pb-1" src="shop/product/p6.png" alt="">
+
+                    <div class="small-img-group">
+                        <div class="small-img-col ">
+                         <img src="shop/product/p6.png"  class="small-img" width="100%" height="80%" alt="">
+                        </div>
+                        <div class="small-img-col">
+                        <img src="shop/product/p62.png"  class="small-img" width="100%" height="80%" alt="">
+                        </div>
+                        <div class="small-img-col">
+                        <img src="shop/product/p63.png"  class="small-img" width="100%" height="80%" alt="">
+                        </div>
+                        <div class="small-img-col">
+                        <img src="shop/product/p64.png"  class="small-img" width="100%" height="80%" alt="">
+                    </div>
+                </div>
+            </div>
+
+        <div class="col-lg-6 col-md-12 col-12">
+
+            <h6 class="mt-4" >Home / Jeans</h6>
+            <h3 class="py-4">Denim Jeans</h3>
+            <h2>Rs. 850</h2>
+            <select class="my-3">
+                <option>Select Size</option>
+                <option>30</option>
+                <option>32</option>
+                <option>34</option>
+                <option>36</option>
+            </select>
+            <input type="number" value="1">
+            <button class="buy-btn">ADD TO CART</button>
+            <h3 class="mt-5 mb-3">Product Details</h3>
+            <span>This is a sky blue denim Jeans.It is for men.It is sky Blue color with awosome design.</span>
+        </div>
+        </div>
+
+      </section>
+
+      <section id="S&J" class="container my-5 pb-5">
+        <div class="container text-center mt-5 py-5">
+          <h3>Shirts & Jeans</h3>
+          <hr class="mx-auto">
+  
+        </div>
+        <div class="row mx auto container-fluid">
+          <div class="product text-center col-lg-3 col-md-4 col-12">
+            <img src="S&J/s1.png" class="img-fluid mb-3" alt="">
+            <h5 class="p-name">Shirt</h5>
+            <h4 class="p-price">Rs. 450</h4>
+            <button class="buy-btn">BUY NOW</button>
+          </div>
+          <div class="product text-center col-lg-3 col-md-4 col-12">
+            <img src="S&J/s4.png" class="img-fluid mb-3" alt="">
+            <h5 class="p-name">Jeans</h5>
+            <h4 class="p-price">Rs. 800</h4>
+            <button class="buy-btn">BUY NOW</button>
+          </div>
+          <div class="product text-center col-lg-3 col-md-4 col-12">
+            <img src="S&J/s2.png" class="img-fluid mb-3" alt="">
+            <h5 class="p-name">Shirt</h5>
+            <h4 class="p-price">Rs. 450</h4>
+            <button class="buy-btn">BUY NOW</button>
+          </div>
+          <div class="product text-center col-lg-3 col-md-4 col-12">
+            <img src="S&J/s3.png" class="img-fluid mb-3" alt="">
+            <h5 class="p-name">Jeans</h5>
+            <h4 class="p-price">Rs. 900</h4>
+            <button class="buy-btn">BUY NOW</button>
+          </div>
+        </div>
+  
+      </section>
+
+
+
+    <footer class="mt-2 py-5">
+        <div class="row container mx-auto pt-2">
+          <div class="footer-one col-lg-3 col-md-6 col-12">'
+            <img src="logo/logo3.png" alt="logo" height="60rem" width="60rem" />
+            <h5>Khatri's cloth</h5>
+            <p class="pt-5">This is a Ecommerce clothing website of business, In this website many type of product mention here.</p>
+          </div>
+          <div class="footer-one col-lg-3 col-md-6 col-12 mb-3">
+            <h5 class="pb-2">Featured</h5>
+            <ul class="text-uppercase list-unstyled">
+                <li><a href="#">men</a></li>
+                <li><a href="#">boys</a></li>
+                <li><a href="#">New arrivals</a></li>
+                <li><a href="#">Shirts</a></li>
+                <li><a href="#">Pants</a></li>
+                <li><a href="#">T-shirts</a></li>
+            </ul>
+          </div>
+          <div class="footer-one col-lg-3 col-md-6 col-12 mb-3">
+            <h5 class="pb-2">Contact Us</h5>
+            <div>
+              <h6 class="text-uppercase">Address</h6>
+              <p>Nani bazar,Arya street,khatri's cloth,Gondal</p>
+            </div>
+            <div>
+              <h6 class="text-uppercase">Phone</h6>
+              <p>+91--81600XXXXX</p>
+            </div>
+            <div> 
+              <h6 class="text-uppercase">Email</h6>
+              <p>khatricloth@gmali.com</p>
+            </div>
+          </div>
+          <div class="footer-one col-lg-3 col-md-6 col-12 mb-3">
+            <h5 class="pb-2">Instagram</h5>
+            <div class="row">
+              <img class="img-fluid w-25 h-100 m-2" src="insta/i1.png" alt="">
+              <img class="img-fluid w-25 h-100 m-2" src="insta/i2.png" alt="">
+              <img class="img-fluid w-25 h-100 m-2" src="insta/i3.png" alt="">
+              <img class="img-fluid w-25 h-100 m-2" src="insta/i4.png" alt="">
+              <img class="img-fluid w-25 h-100 m-2" src="insta/i5.png" alt="">
+            </div>
+  
+          </div>
+        </div>
+        <div class="copyright mt-5">
+          <div class="row container mx-auto">
+  
+            <div class="col-lg-3 col-md-6 col-12 mb-3">
+              <img class="img-fluid w-80 h-45" src="payment/p1.png" alt="">
+            </div>
+            
+            <div class="col-lg-4 col-md-6 col-12 text-nowrap mb-4" >
+              <p>Khatri's cloth Ⓒ 2021. All Rights Reserved</p>
+            </div>
+            <div class="col-lg-4 col-md-6 col-12" >
+              <a href="#"><i class="fa-brands fa-facebook-square" ></i></a>
+              <a href="#"> <i class="fa-brands fa-youtube"></i></a>
+              <a href="#"> <i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+  
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js" integrity="sha384-7+zCNj/IqJ95wo16oMtfsKbZ9ccEh31eOz1HGyDuCQ6wgnyJNSYdrPa03rtR1zdB" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js" integrity="sha384-QJHtvGhmr9XOIpI6YVutG+2QOK9T+ZnN4kzFN1RtK3zEFEIsxhlmWl5/YESvpZ13" crossorigin="anonymous"></script>
+
+    <script>
+
+        var MainImg = document.getElementById('Mainimg');
+        var smallimg = document.getElementsByClassName('small-img');
+
+        smallimg[0].onclick = function(){
+            MainImg.src = smallimg[0].src;
+        }
+        smallimg[1].onclick = function(){
+            MainImg.src = smallimg[1].src;
+        }
+        smallimg[2].onclick = function(){
+            MainImg.src = smallimg[2].src;
+        }
+        smallimg[3].onclick = function(){
+            MainImg.src = smallimg[3].src;
+        }
+    </script>
+
+</body>
+</html>

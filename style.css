@@ -1,0 +1,307 @@
+@import url('https://fonts.googleapis.com/css2family=poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+        font-family: 'poppins',sans-serif;
+
+}
+
+h1{
+        font-size: 2.5rem;
+        font-weight: 700;
+        font-family: cursive;
+}
+
+h2{
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+h3{
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+h4{
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+h5{
+    font-size: 1.2 rem;
+    font-weight: 600;
+    color: #1d1d1d;
+    
+}
+
+h6{
+        color: #d8d8d8;
+
+}
+hr{
+    width: 30px;
+    height: 2px;
+    background-color:#265882;
+}
+
+p{
+    font-size: 1.2rem;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+nav{
+    background-color:rgb(255, 255, 255);
+}
+
+
+button{
+
+    font-size: 0.8rem;
+    font-weight: 700;
+    outline: none;
+    border: none;
+    background-color: #265882;
+    color: aliceblue;
+    padding: 13px 13px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: 0.3s ease;
+}
+button:hover{
+    background-color:#5f969a;
+
+}
+.navbar{
+    font-size: 16px;
+    top: 0;
+    left: 0;
+    box-shadow: 0 3px 10px rgb(156, 166, 168);
+
+}
+.navbar i{
+
+
+}
+
+.navbar-light .navbar-nav .nav-link{
+
+    padding: 0 20px;
+    color: rgb(0, 0, 0);
+    transition: 0.3s ease;
+}
+
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar i:hover,
+.navbar-light .navbar-nav .nav-link.active
+.navbar i.nav-link.active{
+
+    color: rgb(166, 227, 244);
+}
+
+.nav-item{
+
+    font-size: 1.2rem;
+    padding: 1.5px 0px;
+    cursor: pointer;
+    font-weight: 550;
+    transition:0.3s ease ;
+}
+
+#bar{
+
+    font-size: 1.5rem;
+    padding: 7px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s ease;
+    color:black;
+}
+
+#bar:hover,
+#bar.active{
+
+    color:white;
+
+}
+
+
+/*mobile nav*/
+
+.navbar-light .navbar-toggler{
+    border: none;
+    outline: none;
+
+}
+
+#navbarsupportedcontent > ul{
+    justify-content: flex-end;
+    align-items: flex-end;
+    text-align: right;
+}
+
+
+#home{
+
+    background-image: url("back_img4.jpg");
+    width: 100%;
+    height: 90%;
+    background-size: cover;
+    background-position: top center ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+}
+
+#home span{
+    color:rgb(252, 120, 72);
+    font-family:cursive;
+}
+
+
+#new .one img{
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: relative;
+    height: 25rem;
+    width: 100%;
+
+}
+
+#new .one .details{
+    height: 25rem;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: 0.3s ease;
+}
+.one:hover .details{
+    cursor: pointer;
+
+    background-color: rgba(206, 239, 255, 0.11);
+}
+#new .one:nth-child(1) .details{
+    font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif ;
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: start;
+}
+#new .one:nth-child(2) .details{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    align-items: center;
+    text-align:center;
+}
+#new .one:nth-child(3) .details{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: flex;
+    justify-content:end;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: end;
+}
+/*product*/
+
+.product{
+    cursor: pointer;
+    margin-bottom: 2rem;
+}
+
+.product img{
+    transition: o.3s all;
+    height: 15rem;
+}
+
+.product:hover img{
+    opacity: 0.7;
+}
+
+.product .buy-btn{
+
+    transform: translateY(20px);
+    opacity: 0;
+    transition: 0.3s all;
+}
+
+.product:hover .buy-btn{
+
+    transform: translateY(0);
+    opacity: 1;
+}
+
+#banner{
+    background-image: url("banner/b1.png");
+    width: 100%;
+    height: 60vh;
+    background-size: cover;
+    background-position: top 70px center ;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+
+}
+#banner h4{
+    color:wheat;
+}
+#banner h1{
+    color: wheat;
+}
+
+footer{
+     
+    background-color:#60b2ba;
+}
+
+footer h5{
+
+    color: #d8d8d8;
+    font-weight: 700;
+}
+
+footer li{
+
+    padding-bottom: 4px;
+}
+footer li a{
+
+    font-size: 0.9rem;
+    color: rgb(3, 58, 76);    
+}
+footer li a:hover{
+
+    color: #d8d8d8;
+    font-size: 1rem;
+}
+
+footer p{
+
+    color: rgb(3, 58, 76);
+    font-size: 1.1rem;
+}
+
+footer  a i{
+    color: #ffffff;
+    width: 38px;
+    height: 38px;
+    margin: 0 5px;
+}
+
+footer a:hover i{
+
+    color: #1d1d1d;
+}
